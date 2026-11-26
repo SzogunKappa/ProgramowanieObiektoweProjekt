@@ -1,0 +1,2 @@
+# ProgramowanieObiektoweProjekt
+Chwilowy plik README
